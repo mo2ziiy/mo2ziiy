@@ -1,208 +1,61 @@
-<div align="center">
-
-# Hi 👋, I'm Mohamed Saleh
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=7B68EE&center=true&vCenter=true&repeat=true&width=750&height=60&lines=Cybersecurity+%26+AI+Student;Aspiring+SOC+Analyst;Blue+Team+%26+Threat+Detection;Incident+Response+%26+DFIR;Digital+Forensics;Front-End+Developer"
-  alt="Typing Animation"
-/>
-
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hero-small.svg">
+  <img src="assets/hero.svg" width="100%" alt="Mohamed Saleh. Security operations, digital forensics and incident response. Executive Director at Arabian Academy, product and frontend developer.">
+</picture>
 <br>
-
-<img
-  src="https://komarev.com/ghpvc/?username=mo2ziiy&label=PROFILE+VIEWS&color=7B68EE&style=for-the-badge"
-  alt="Profile Views"
-/>
-
-</div>
-
----
-
-# 💫 About Me
-
-I'm **Mohamed Saleh**, a 20-year-old Cybersecurity and Artificial Intelligence student from Egypt 🇪🇬.
-
-I study at **Horus University — Faculty of Artificial Intelligence**, specializing in **Cybersecurity**.
-
-My main interests are **Security Operations Center operations, Blue Teaming, threat detection, incident response, log analysis, network monitoring, Digital Forensics and DFIR**.
-
-Alongside cybersecurity, I have experience in software and front-end development. This allows me to understand systems from both a developer's perspective and a defender's perspective.
-
-- 🛡️ Aspiring SOC Analyst and Blue Team professional
-- 🔍 Interested in Threat Detection, Incident Response and DFIR
-- 🔎 Interested in Digital Forensics and system investigation
-- 💻 Front-End Developer using React and TypeScript
-- 🤖 Interested in AI-powered security solutions
-- 🌱 Continuously learning and building real-world projects
-
----
-
-# 🛡️ Cybersecurity
-
-<div align="center">
-
-![SOC](https://img.shields.io/badge/SOC_Operations-181717?style=for-the-badge&logo=securityscorecard&logoColor=7B68EE)
-![Blue Team](https://img.shields.io/badge/Blue_Teaming-0A66C2?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Threat Detection](https://img.shields.io/badge/Threat_Detection-6F42C1?style=for-the-badge&logo=target&logoColor=white)
-![Incident Response](https://img.shields.io/badge/Incident_Response-D14836?style=for-the-badge&logo=firefoxbrowser&logoColor=white)
-![DFIR](https://img.shields.io/badge/DFIR-111827?style=for-the-badge&logo=files&logoColor=7B68EE)
-![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-4B0082?style=for-the-badge&logo=searchengin&logoColor=white)
-![Network Security](https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge&logo=cisco&logoColor=white)
-
-</div>
-
----
-
-# 💻 Tech Stack
-
-## Programming Languages
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,javascript,typescript,html,css&perline=7" alt="Programming Languages"/>
-
-</div>
-
-## Cybersecurity & Systems
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=kali,linux,bash,windows,powershell&perline=5" alt="Cybersecurity and Systems"/>
-
-</div>
-
-## Development Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,docker,postman,figma&perline=7" alt="Development Tools"/>
-
-</div>
-
----
-
-# 🔐 Security Tools
-
-<div align="center">
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![IBM QRadar](https://img.shields.io/badge/IBM_QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux CLI](https://img.shields.io/badge/Linux_CLI-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-# 🚀 Featured Project
-
-## 🤖 Android Malware Detection
-
-An AI-powered malware detection project that classifies Android applications as benign or malicious using machine learning models.
-
-- Python
-- XGBoost
-- Random Forest
-- Logistic Regression
-- Decision Tree
-- KNN
-- Data preprocessing
-- Model evaluation
-- Streamlit interface
-
----
-
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img
-  width="48%"
-  src="https://github-readme-stats.vercel.app/api?username=mo2ziiy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
-  alt="GitHub Stats"
-/>
-
-<img
-  width="48%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=mo2ziiy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-  alt="Top Languages"
-/>
-
-</div>
-
+I'm a third-year Artificial Intelligence student in the Cybersecurity Department at Horus University, Egypt. My focus is security operations (SOC), digital forensics and incident response.
+I also run Arabian Academy as Executive Director, and I design and build its app, website and internal systems. Building software shows me how systems are put together, and security shows me how they get broken.
+<p>
+<a href="https://www.linkedin.com/in/mohamed-saleh-a31038376"><img src="assets/link-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:mohamedssayed25112006@gmail.com"><img src="assets/link-gmail.svg" height="44" alt="Email"></a>
+<a href="https://x.com/mo2ziiy"><img src="assets/link-x.svg" height="44" alt="X"></a>
+<a href="https://www.instagram.com/muhammedls7_/"><img src="assets/link-instagram.svg" height="44" alt="Instagram"></a>
+</p>
+What I'm working on
+Security. Network traffic in Wireshark, Windows event logs in Event Viewer, Linux, and Active Directory basics. I'm learning how SIEM platforms like Splunk, IBM QRadar and the ELK Stack fit together.
+Leadership. 25+ people across marketing, sales, operations, HR, reception and training. Before this role I managed the academy's summer training program for 450+ students, with Horus University and Alexandria University as partners.
+AI-assisted development. Claude Code and OpenAI Codex for coding, debugging and review, with prompt and context engineering behind it.
+Main project: Arabian Academy's digital ecosystem
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/academy-small.svg">
+  <img src="assets/academy.svg" width="100%" alt="The three parts of the ecosystem: a student app built with Flutter and Dart, a public website, and internal systems for staff, built with Next.js, React, TypeScript and Tailwind CSS.">
+</picture>
+One connected product, currently in development. I'm the product owner, system analyst, UI/UX designer and frontend developer, working with a separate backend developer.
+Requirements, business logic, workflows and user journeys
+One Figma design system shared by web and mobile
+Web interfaces in Next.js, React, TypeScript and Tailwind CSS
+Mobile app in Flutter and Dart
+Toolbox
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/toolbox-small.svg">
+  <img src="assets/toolbox.svg" width="100%" alt="Security: Wireshark, Windows Event Viewer, Linux, PowerShell, Cisco Packet Tracer. SIEM, learning now: Splunk, IBM QRadar, ELK Stack. Web: Next.js, React, TypeScript, JavaScript, Tailwind CSS. Mobile and design: Flutter, Dart, Figma. Code: Python, HTML, CSS, Git, GitHub. AI tools: Claude Code, OpenAI Codex, Perplexity.">
+</picture>
+Third place, nationally
+I presented BrainFuel, a platform where students show their projects, share ideas and work together, at the National Scientific Poster Competition. It placed third among participants from 20+ Egyptian universities (First Sustainable Innovation Summit, Tanta University, 2025).
+Certificates
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/certificates-small.svg">
+  <img src="assets/certificates.svg" width="100%" alt="Certificates from Google (4 courses), IBM (2), Cisco (1) and NVIDIA (1).">
+</picture>
+<details>
+<summary><b>See all courses and training</b></summary>
 <br>
-
-<div align="center">
-
-<img
-  src="https://streak-stats.demolab.com?user=mo2ziiy&theme=tokyonight&hide_border=true"
-  alt="GitHub Streak"
-/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img
-  src="https://github-profile-trophy.vercel.app/?username=mo2ziiy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6"
-  alt="GitHub Trophies"
-/>
-
-</div>
-
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=mo2ziiy&theme=tokyo-night&hide_border=true&area=true"
-  alt="Contribution Graph"
-/>
-
-</div>
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/mohamed-saleh-a31038376">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohamed_Saleh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://mo2ziiy.github.io/mo2ziiiy/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_Website-7B68EE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-
-<a href="https://github.com/mo2ziiy">
-  <img src="https://img.shields.io/badge/GitHub-mo2ziiy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://x.com/mo2ziiy">
-  <img src="https://img.shields.io/badge/X-mo2ziiy-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-
-<a href="https://www.instagram.com/muhammedls7_/">
-  <img src="https://img.shields.io/badge/Instagram-muhammedls7_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Build. Secure. Improve. Repeat.
-
-⭐ Thanks for visiting my GitHub profile!
-
-</div>
+From	Course
+Google	Foundations of Cybersecurity
+Google	Play It Safe: Manage Security Risks
+Google	Connect and Protect: Networks and Network Security
+Google	Tools of the Trade: Linux and SQL
+IBM	Introduction to Cybersecurity Careers
+IBM	Cloud Computing Fundamentals
+Cisco	Introduction to Network Automation
+NVIDIA	Introduction to Networking
+INSTANT	SOC Diploma (one-month program)
+Arabian Academy	SOC Training
+CodeSpark Academy	Network Fundamentals
+CodeSpark Academy	Cybersecurity Fundamentals
+</details>
+<br>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/footer-small.svg">
+  <img src="assets/footer.svg" width="100%" alt="Build. Secure. Improve. Repeat.">
+</picture>
