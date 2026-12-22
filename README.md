@@ -10,10 +10,8 @@ I'm a third-year Artificial Intelligence student in the Cybersecurity Department
 I also run **Arabian Academy** as Executive Director, and I design and build its app, website and internal systems. Building software shows me how systems are put together, and security shows me how they get broken.
 
 <p>
-<a href="https://www.linkedin.com/in/mohamed-saleh-a31038376"><img src="assets/link-linkedin.svg" height="44" alt="LinkedIn"></a>
 <a href="mailto:mohamedssayed25112006@gmail.com"><img src="assets/link-gmail.svg" height="44" alt="Email"></a>
-<a href="https://x.com/mo2ziiy"><img src="assets/link-x.svg" height="44" alt="X"></a>
-<a href="https://www.instagram.com/muhammedls7_/"><img src="assets/link-instagram.svg" height="44" alt="Instagram"></a>
+<a href="https://www.linkedin.com/in/mohamed-saleh-a31038376"><img src="assets/link-linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
 ## What I'm working on
