@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/hero-small.svg">
-  <img src="assets/hero.svg" width="100%" alt="Mohamed Saleh. Security operations, digital forensics and incident response. Executive Director at Arabian Academy, product and frontend developer.">
+  <source media="(max-width: 640px)" srcset="assets/name-banner-small.svg">
+  <img src="assets/name-banner.svg" width="100%" alt="Mohamed Saleh. Security operations, digital forensics and incident response. Executive Director at Arabian Academy, product and frontend developer.">
 </picture>
 
 <br>
