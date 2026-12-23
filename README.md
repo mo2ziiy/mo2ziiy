@@ -43,6 +43,13 @@ One connected product, currently in development. I'm the product owner, system a
   <img src="assets/toolbox.svg" width="100%" alt="Security: Wireshark, Windows Event Viewer, Linux, PowerShell, Cisco Packet Tracer. SIEM, learning now: Splunk, IBM QRadar, ELK Stack. Web: Next.js, React, TypeScript, JavaScript, Tailwind CSS. Mobile and design: Flutter, Dart, Figma. Code: Python, HTML, CSS, Git, GitHub. AI tools: Claude Code, OpenAI Codex, Perplexity.">
 </picture>
 
+## Event leadership: Before Brand
+
+I was the **Lead Event Organizer** of Before Brand, Arabian Academy's personal-branding event for the tech community, held on August 27, 2026 at the Engineers Syndicate in Alexandria. I developed the event strategy and plan, and directed on-site organization on the day.
+
+- 400+ attendees, with the head of the Alexandria Engineers Syndicate in attendance
+- Speakers: Osama Elzero, Mohamed Fathy, Youssef Bastawisy and Hozaifa Mostafa
+
 ## Third place, nationally
 
 I presented **BrainFuel**, a platform where students show their projects, share ideas and work together, at the National Scientific Poster Competition. It placed third among participants from 20+ Egyptian universities (First Sustainable Innovation Summit, Tanta University, 2025).
