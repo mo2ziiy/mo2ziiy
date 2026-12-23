@@ -1,13 +1,13 @@
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/name-banner-small.svg">
-  <img src="assets/name-banner.svg" width="100%" alt="Mohamed Saleh. Security operations, digital forensics and incident response. Executive Director at Arabian Academy, product and frontend developer.">
+  <source media="(max-width: 640px)" srcset="assets/profile-banner-small.svg">
+  <img src="assets/profile-banner.svg" width="100%" alt="Mohamed Saleh. Security operations, digital forensics and incident response. CEO of Arabian Academy, product and frontend developer.">
 </picture>
 
 <br>
 
 I'm a third-year Artificial Intelligence student in the Cybersecurity Department at **Horus University**, Egypt. My focus is security operations (SOC), digital forensics and incident response.
 
-I also run **Arabian Academy** as Executive Director, and I design and build its app, website and internal systems. Building software shows me how systems are put together, and security shows me how they get broken.
+I also run **Arabian Academy** as **CEO**, and I design and build its app, website and internal systems. Building software shows me how systems are put together, and security shows me how they get broken.
 
 <p>
 <a href="mailto:mohamedssayed25112006@gmail.com"><img src="assets/link-gmail.svg" height="44" alt="Email"></a>
