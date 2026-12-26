@@ -22,19 +22,42 @@ I also run **Arabian Academy** as **CEO**, and I design and build its app, websi
 
 **AI-assisted development.** Claude Code and OpenAI Codex for coding, debugging and review, with prompt and context engineering behind it.
 
-## Main project: Arabian Academy's digital ecosystem
+## What I build
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/academy-small.svg">
-  <img src="assets/academy.svg" width="100%" alt="The three parts of the ecosystem: a student app built with Flutter and Dart, a public website, and internal systems for staff, built with Next.js, React, TypeScript and Tailwind CSS.">
+  <source media="(max-width: 640px)" srcset="assets/what-i-build-small.svg">
+  <img src="assets/what-i-build.svg" width="100%" alt="Mobile apps in Flutter and Dart. Websites and management systems in Next.js, React, TypeScript and Tailwind CSS.">
 </picture>
 
-One connected product, currently in development. I'm the product owner, system analyst, UI/UX designer and frontend developer, working with a separate backend developer.
+I take a product from requirements and system analysis to UI/UX design in Figma, then build the frontend.
 
-- Requirements, business logic, workflows and user journeys
-- One Figma design system shared by web and mobile
-- Web interfaces in Next.js, React, TypeScript and Tailwind CSS
-- Mobile app in Flutter and Dart
+## Projects
+
+### Hopwise
+
+<a href="https://hopwise-theta.vercel.app">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hopwise-small.webp">
+  <img src="assets/hopwise.webp" width="100%" alt="A Hopwise lesson: a packet travels from a laptop through a switch, a router and the internet to a web server, with each step explained beside it.">
+</picture>
+</a>
+
+A free networking course you learn by watching it work, in English and Egyptian Arabic. **[Open Hopwise](https://hopwise-theta.vercel.app)**
+
+- 73 animated lessons in 8 levels, from what a network is to security, cloud and automation
+- A lab with typed Cisco commands, subnetting practice and faults to fix
+- An exam for every level, mock exams for six certifications, and a certificate anyone can verify
+- Built with React, TypeScript and Vite, with Supabase for accounts and progress
+
+### Arabian Academy ecosystem
+
+One connected product for the academy, currently in development. I'm the product owner, system analyst, UI/UX designer and frontend developer, working with a separate backend developer. I'm building:
+
+1. **Student app**, in Flutter and Dart
+2. **Public website**, in Next.js, React, TypeScript and Tailwind CSS
+3. **Management system** for staff and managers, on the same web stack
+
+All three share one Figma design system.
 
 ## Toolbox
 
